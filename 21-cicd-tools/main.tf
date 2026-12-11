@@ -62,10 +62,10 @@ resource "aws_instance" "sonarqube" {
   subnet_id = local.public_subnet_id #replace your Subnet in default VPC
   key_name = "daws-90s"
   # need more for terraform
-  /* root_block_device {
-    volume_size = 20
+   root_block_device {
+    volume_size = 30
     volume_type = "gp3" # or "gp2", depending on your preference
-  } */
+    } 
   tags = merge(
     local.common_tags,
     {
