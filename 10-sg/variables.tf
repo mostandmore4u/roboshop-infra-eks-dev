@@ -16,7 +16,7 @@ variable "sg_names" {
         "public_alb",
         "bastion",
         "eks_control_plane",
-        "eks_node"
+        "eks_node",
         "jenkins", 
         "jenkins_agent", 
         "sonar" # im using a docker image to spin up sonar community image from dockerhub
