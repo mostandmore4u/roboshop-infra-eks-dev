@@ -58,6 +58,7 @@ resource "aws_instance" "sonarqube" {
   ami           = local.sonar_ami_id
   instance_type = "t3.large"
   vpc_security_group_ids = [local.sonar_sg_id]
+  user_data = file("sonar.sh")
   subnet_id = local.public_subnet_id #replace your Subnet in default VPC
   key_name = "daws-90s"
   # need more for terraform
